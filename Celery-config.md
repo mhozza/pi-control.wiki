@@ -40,8 +40,8 @@ CELERYBEAT_PID_FILE="/var/www/malina/celery_beat.pid"
 # Workers should run as an unprivileged user.
 #   You need to create this user manually (or you can choose
 #   a user/group combination that already exists (e.g., nobody).
-CELERYD_USER="www-python"
-CELERYD_GROUP="www-python"
+CELERYD_USER="www-data"
+CELERYD_GROUP="www-data"
 CELERYBEAT_USER=$CELERYD_USER
 CELERYBEAT_GROUP=$CELERYD_GROUP
 # If enabled pid and log directories will be created if missing,

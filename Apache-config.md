@@ -25,7 +25,7 @@ ErrorLog ${APACHE_LOG_DIR}/malina_error.log
 CustomLog ${APACHE_LOG_DIR}/malina_access.log combined
 
 WSGIScriptAlias / /var/www/malina/pi-control/pi_control/pi_control/wsgi.py
-WSGIDaemonProcess pi-control python-path=/var/www/malina/pi-control/pi_control:/var/www/malina/venv/lib/python3.5/site-packages
+WSGIDaemonProcess pi-control python-path=/var/www/malina/pi-control/pi_control:/var/www/malina/venv/lib/python3.7/site-packages
 WSGIProcessGroup pi-control
 
 Alias /media/ /var/www/malina/pi-control/.media/

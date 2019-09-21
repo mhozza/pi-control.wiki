@@ -1,6 +1,6 @@
 Welcome to the pi-control wiki!
 
-## Building themulti-arch image:
+## Building the multi-arch image:
 
 `docker buildx build --platform linux/amd64,linux/arm/v7 -t mhozza/pi-control:latest --push -f docker/prod/Dockerfile .`
 
